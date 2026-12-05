@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Landing } from "@/lib/landings";
+import { HIDDEN_LANDING_HREFS } from "@/lib/landings";
 import { SITE_URL } from "@/lib/seo";
 import JsonLd from "./JsonLd";
 import Breadcrumbs from "./Breadcrumbs";
@@ -107,7 +108,7 @@ export default function LandingPage({
           Explore further
         </p>
         <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-          {data.related.map((link) => (
+          {data.related.filter((link) => !HIDDEN_LANDING_HREFS.includes(link.href)).map((link) => (
             <li key={link.href}>
               <Link
                 href={link.href}

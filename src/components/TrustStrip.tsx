@@ -1,9 +1,9 @@
 import type { Translations } from "@/i18n/translations";
-import { IEC, GSTIN } from "@/lib/config";
+import { IEC, GSTIN, HERO_ONLY } from "@/lib/config";
 import { getOemLogo } from "@/lib/brandLogos";
 
 // Fitment-reference brands shown as logo chips (text chip when no logo file).
-const FITMENT_BRANDS = ["Hero", "Bajaj", "TVS", "Honda"] as const;
+const FITMENT_BRANDS: readonly string[] = HERO_ONLY ? ["Hero"] : ["Hero", "Bajaj", "TVS", "Honda"];
 
 /** OEM fitment logos on small light chips (the logo files have opaque light
  * backgrounds, so a cream chip is the uniform treatment). */
@@ -47,12 +47,16 @@ export default function TrustStrip({ t }: { t: Translations }) {
     {
       key: "brands",
       value: (
-        <span data-countup="4" data-countup-suffix="+" style={{ fontVariantNumeric: "tabular-nums" }}>
-          4+
+        <span
+          data-countup={HERO_ONLY ? "27" : "4"}
+          data-countup-suffix="+"
+          style={{ fontVariantNumeric: "tabular-nums" }}
+        >
+          {HERO_ONLY ? "27+" : "4+"}
         </span>
       ),
-      label: t.trust.brandsLabel,
-      sub: <FitmentChips label={t.trust.brandsSub} />,
+      label: HERO_ONLY ? "Hero models" : t.trust.brandsLabel,
+      sub: <FitmentChips label={HERO_ONLY ? "Hero-fitment" : t.trust.brandsSub} />,
       mono: false,
     },
     { key: "iec", value: IEC, label: t.trust.iecLabel, sub: null, mono: true },

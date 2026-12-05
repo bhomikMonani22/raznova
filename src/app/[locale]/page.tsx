@@ -23,14 +23,15 @@ export async function generateMetadata({
   };
 }
 import Hero from "@/components/Hero";
-import catalogs from "@/data/catalogs.json";
+import { VISIBLE_CATALOGS } from "@/lib/catalogData";
 import showcase from "@/data/showcase.json";
-import type { CatalogEntry, ShowcasePart } from "@/lib/types";
+import type { ShowcasePart } from "@/lib/types";
 import type { ShowcaseGroup } from "@/components/Showcase";
 import { FEATURED_BIKES } from "@/lib/featuredBikes";
 import { getOemLogo } from "@/lib/brandLogos";
+import { HERO_ONLY } from "@/lib/config";
 
-const OEM_FITMENT_BRANDS = ["Hero", "Bajaj", "TVS"] as const;
+const OEM_FITMENT_BRANDS: readonly string[] = HERO_ONLY ? ["Hero"] : ["Hero", "Bajaj", "TVS"];
 
 /** Build the showcase payload server-side: pre-grouped per featured bike,
  * one locale's description only, and just the fields the card renders.
@@ -38,9 +39,11 @@ const OEM_FITMENT_BRANDS = ["Hero", "Bajaj", "TVS"] as const;
  * client (LCP/TBT budget). */
 function buildShowcaseGroups(locale: string): ShowcaseGroup[] {
   const parts = showcase as ShowcasePart[];
-  const all = catalogs as CatalogEntry[];
+  const all = VISIBLE_CATALOGS;
 
-  return FEATURED_BIKES.map((bike) => {
+  // In Hero-only mode the showcase features Hero platforms only.
+  const bikes = HERO_ONLY ? FEATURED_BIKES.filter((b) => b.brand === "Hero") : FEATURED_BIKES;
+  return bikes.map((bike) => {
     const match = bike.catalogModel
       ? all.find(
           (c) =>
@@ -116,7 +119,7 @@ export default async function HomePage({
           src: getOemLogo(brand) ?? "",
         })).filter((l) => l.src)}
       />
-      <BrandsMarquee t={t} />
+      {!HERO_ONLY && <BrandsMarquee t={t} />}
       <HowWeWork t={t} />
       <LightSection t={t} />
       <WhyRaznova t={t} />

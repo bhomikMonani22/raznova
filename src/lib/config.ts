@@ -11,6 +11,16 @@ export const SUPABASE_URL = "https://lsnudhxlyypugunlgwxi.supabase.co";
 
 export const BRAND_NAME = "Raznova";
 
+// HERO-ONLY MODE ---------------------------------------------------------
+// While we only accept Hero spare-parts export orders, the storefront
+// presents as a pure Hero exporter: Bajaj/TVS/Honda vehicle catalogues, the
+// aftermarket part-brand catalogues, the multi-brand export catalogue, and
+// the Bajaj/TVS/Honda landing pages are all hidden from nav, routes, sitemap,
+// schema and copy. Nothing is deleted — flip this to false to bring every
+// channel back exactly as it was. (Full all-brands snapshot also preserved on
+// the git branch `all-brands-snapshot`.)
+export const HERO_ONLY = true;
+
 export function whatsappLink(message: string) {
   const digits = WHATSAPP_NUMBER.replace(/[^\d+]/g, "");
   return `https://wa.me/${digits.replace("+", "")}?text=${encodeURIComponent(message)}`;

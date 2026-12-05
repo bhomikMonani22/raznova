@@ -19,17 +19,17 @@ const COPY: Record<
   en: {
     eyebrow: "Colombia · early-mover opportunity",
     heading: "Get ahead on Hero-fitment parts",
-    body: "Hero, Bajaj and TVS are among the most common Indian-made motorcycles on Colombian roads — and as that fleet ages, replacement-parts demand only grows. Stock OEM-pattern, Hero-fitment spare parts now and hold the early-mover position in your city. Bajaj and TVS ranges ship on the same container, at factory-direct FOB/CIF pricing.",
+    body: "Hero is among the most common Indian-made motorcycles on Colombian roads — and as that fleet ages, replacement-parts demand only grows. Stock OEM-pattern, Hero-fitment spare parts now and hold the early-mover position in your city, at factory-direct FOB/CIF pricing.",
     cta: "Build a Hero bulk order on WhatsApp",
-    wa: "Hi Raznova, I'm a distributor in Colombia. I'd like to import OEM-pattern Hero-fitment spare parts in bulk — and Bajaj/TVS too. Please send your catalogue and FOB/CIF pricing for my market.",
+    wa: "Hi Raznova, I'm a distributor in Colombia. I'd like to import OEM-pattern Hero-fitment spare parts in bulk. Please send your catalogue and FOB/CIF pricing for my market.",
     secondary: "See the full Hero-fitment catalogue — 11,251 references",
   },
   es: {
     eyebrow: "Colombia · ventaja de ser el primero",
     heading: "Adelántese con repuestos con fitment Hero",
-    body: "Los modelos Hero, Bajaj y TVS están entre las motos indias más comunes en las vías de Colombia, y a medida que ese parque envejece, la demanda de repuestos solo crece. Importe ahora repuestos con fitment Hero (patrón OEM / compatibles) y tome la ventaja de ser el primero en su ciudad. También surtimos Bajaj y TVS en el mismo contenedor, con precios FOB/CIF directos de fábrica.",
+    body: "Las motos Hero están entre las motos indias más comunes en las vías de Colombia, y a medida que ese parque envejece, la demanda de repuestos solo crece. Importe ahora repuestos con fitment Hero (patrón OEM / compatibles) y tome la ventaja de ser el primero en su ciudad, con precios FOB/CIF directos de fábrica.",
     cta: "Arme un pedido Hero al por mayor por WhatsApp",
-    wa: "Hola Raznova. Soy distribuidor en Colombia. Quiero importar al por mayor repuestos con fitment Hero (patrón OEM / compatibles), y también Bajaj y TVS. ¿Me envían catálogo y precios FOB/CIF para mi mercado?",
+    wa: "Hola Raznova. Soy distribuidor en Colombia. Quiero importar al por mayor repuestos con fitment Hero (patrón OEM / compatibles). ¿Me envían catálogo y precios FOB/CIF para mi mercado?",
     secondary: "Ver el catálogo completo con fitment Hero — 11.251 referencias",
   },
 };

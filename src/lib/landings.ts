@@ -4,6 +4,8 @@
 // ever appear as compatible-fitment wording ("Hero-fitment", "compatible with
 // Bajaj", "TVS-pattern", "OEM-pattern"), never as "genuine <brand>".
 
+import { HERO_ONLY } from "@/lib/config";
+
 export type LandingFaq = { q: string; a: string };
 export type LandingSection = { heading: string; body: string[] };
 export type LandingLink = { label: string; href: string };
@@ -689,8 +691,27 @@ export const LANDINGS: Landing[] = [
   },
 ];
 
+// In HERO_ONLY mode the Bajaj / TVS / Honda brand landing pages are hidden
+// (routes 404, dropped from sitemap and nav). Everything else — the Hero
+// pages, the market/lane pages and /about — stays. Flip HERO_ONLY to restore.
+const HIDDEN_WHEN_HERO_ONLY = new Set([
+  "bajaj-spare-parts-exporter",
+  "tvs-spare-parts-exporter",
+  "honda-fitment-spare-parts-exporter",
+]);
+
+export const VISIBLE_LANDINGS: Landing[] = HERO_ONLY
+  ? LANDINGS.filter((l) => !HIDDEN_WHEN_HERO_ONLY.has(l.slug))
+  : LANDINGS;
+
+// Hrefs of hidden landings, so other pages can drop dead internal links to
+// them from their "related / explore further" lists while HERO_ONLY is on.
+export const HIDDEN_LANDING_HREFS: string[] = HERO_ONLY
+  ? [...HIDDEN_WHEN_HERO_ONLY].map((s) => `/${s}`)
+  : [];
+
 export function getLanding(slug: string): Landing | undefined {
-  return LANDINGS.find((l) => l.slug === slug);
+  return VISIBLE_LANDINGS.find((l) => l.slug === slug);
 }
 
-export const LANDING_SLUGS = LANDINGS.map((l) => l.slug);
+export const LANDING_SLUGS = VISIBLE_LANDINGS.map((l) => l.slug);

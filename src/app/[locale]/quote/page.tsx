@@ -4,6 +4,7 @@ import { isLocale } from "@/i18n/locales";
 import { getTranslations } from "@/i18n/translations";
 import QuoteForm from "@/components/QuoteForm";
 import HeroCrossSell from "@/components/HeroCrossSell";
+import { HERO_ONLY } from "@/lib/config";
 import { QUOTE_META, canonical, languageAlternates } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
 import { webPage } from "@/lib/schema";
@@ -50,10 +51,12 @@ export default async function QuotePage({
         <QuoteForm locale={locale} t={t} />
       </div>
 
-      {/* Every RFQ path gets a Hero nudge. */}
-      <div className="mt-10">
-        <HeroCrossSell locale={locale} />
-      </div>
+      {/* Hero cross-sell only makes sense when other brands are live. */}
+      {!HERO_ONLY && (
+        <div className="mt-10">
+          <HeroCrossSell locale={locale} />
+        </div>
+      )}
     </div>
   );
 }

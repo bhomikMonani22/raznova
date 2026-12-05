@@ -38,19 +38,19 @@ export function languageAlternates(path = ""): Record<string, string> {
  * descriptions with IEC-registered exporter phrasing. */
 export const HOME_META: Record<Locale, { title: string; description: string }> = {
   en: {
-    title: "Motorcycle Spare Parts Exporter India | Raznova Exports",
+    title: "Hero Spare Parts Exporter India | Raznova Exports",
     description:
-      "IEC-registered two-wheeler spare parts exporter in Pune, India. Hero-fitment, Bajaj-compatible & TVS-pattern ranges shipped worldwide from Nhava Sheva.",
+      "IEC-registered Hero-fitment two-wheeler spare parts exporter in Pune, India. OEM-pattern & aftermarket Hero ranges shipped worldwide from Nhava Sheva.",
   },
   es: {
-    title: "Exportador de Repuestos de Motos — India | Raznova",
+    title: "Exportador de Repuestos Hero — India | Raznova",
     description:
-      "Exportador registrado (IEC) de repuestos para motos desde Pune, India. Líneas compatibles con Hero, Bajaj y TVS enviadas a América Latina.",
+      "Exportador registrado (IEC) de repuestos con fitment Hero desde Pune, India. Líneas patrón OEM y compatibles enviadas a América Latina.",
   },
   "en-ZA": {
-    title: "Two-Wheeler Spare Parts Exporter to Africa | Raznova",
+    title: "Hero Spare Parts Exporter to Africa | Raznova",
     description:
-      "IEC-registered exporter shipping two-wheeler spare parts from India to Southern & East Africa. Hero-fitment, Bajaj-compatible and TVS-pattern ranges.",
+      "IEC-registered exporter shipping Hero-fitment two-wheeler spare parts from India to Southern & East Africa. OEM-pattern and aftermarket Hero ranges.",
   },
 };
 

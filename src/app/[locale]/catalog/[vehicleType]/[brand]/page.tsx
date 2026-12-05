@@ -3,8 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { isLocale } from "@/i18n/locales";
 import { getTranslations } from "@/i18n/translations";
-import catalogs from "@/data/catalogs.json";
-import type { CatalogEntry } from "@/lib/types";
+import { VISIBLE_CATALOGS } from "@/lib/catalogData";
 import CatalogList from "@/components/CatalogList";
 import HeroCrossSell from "@/components/HeroCrossSell";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -31,7 +30,7 @@ export async function generateMetadata({
 }
 
 export function generateStaticParams() {
-  const all = catalogs as CatalogEntry[];
+  const all = VISIBLE_CATALOGS;
   return Array.from(
     new Set(
       all
@@ -54,7 +53,7 @@ export default async function BrandCatalogPage({
   const t = getTranslations(locale);
 
   const brandName = decodeURIComponent(brand);
-  const entries = (catalogs as CatalogEntry[]).filter(
+  const entries = VISIBLE_CATALOGS.filter(
     (c) => c.catalog_type === "vehicle" && c.vehicle_type === vehicleType && c.brand === brandName
   );
 

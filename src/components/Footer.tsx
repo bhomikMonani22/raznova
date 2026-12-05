@@ -11,16 +11,15 @@ import {
   mailtoLink,
   telLink,
 } from "@/lib/config";
-import catalogs from "@/data/catalogs.json";
-import type { CatalogEntry } from "@/lib/types";
-import { LANDINGS } from "@/lib/landings";
+import { VISIBLE_CATALOGS } from "@/lib/catalogData";
+import { VISIBLE_LANDINGS as LANDINGS } from "@/lib/landings";
 
 // The header's brand dropdowns only render once opened, so their links are
 // absent from the server HTML. This footer carries the site's real
 // navigational link graph instead: every catalog, aftermarket-brand and
 // landing page is reachable from every page, for crawlers and for users.
 function navGroups(locale: Locale) {
-  const all = catalogs as CatalogEntry[];
+  const all = VISIBLE_CATALOGS;
 
   const vehicleBrands = Array.from(
     new Set(all.filter((c) => c.catalog_type === "vehicle").map((c) => c.brand))
@@ -148,20 +147,22 @@ export default function Footer({ locale, t }: { locale: Locale; t: Translations 
             </ul>
           </div>
 
-          <div>
-            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--ink)]/70">
-              {t.nav.partBrands}
-            </p>
-            <ul className="mt-3 space-y-2">
-              {partLinks.map((link) => (
-                <li key={link.href}>
-                  <Link href={link.href} className="transition-colors hover:text-[var(--accent)]">
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
+          {partLinks.length > 0 && (
+            <div>
+              <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--ink)]/70">
+                {t.nav.partBrands}
+              </p>
+              <ul className="mt-3 space-y-2">
+                {partLinks.map((link) => (
+                  <li key={link.href}>
+                    <Link href={link.href} className="transition-colors hover:text-[var(--accent)]">
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
 
           {showLandings && (
             <>

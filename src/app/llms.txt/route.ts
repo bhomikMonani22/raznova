@@ -1,12 +1,12 @@
-import catalogs from "@/data/catalogs.json";
-import type { CatalogEntry } from "@/lib/types";
-import { LANDINGS } from "@/lib/landings";
+import { VISIBLE_CATALOGS } from "@/lib/catalogData";
+import { VISIBLE_LANDINGS as LANDINGS } from "@/lib/landings";
 import { SITE_URL } from "@/lib/seo";
 import {
   CONTACT_EMAIL,
   CONTACT_PHONE_DISPLAY,
   IEC,
   GSTIN,
+  HERO_ONLY,
 } from "@/lib/config";
 
 // /llms.txt — the llmstxt.org convention: a concise, factual, link-rich
@@ -17,7 +17,7 @@ import {
 export const dynamic = "force-static";
 
 export function GET() {
-  const all = catalogs as CatalogEntry[];
+  const all = VISIBLE_CATALOGS;
   const vehicleBrands = Array.from(
     new Set(all.filter((c) => c.catalog_type === "vehicle").map((c) => c.brand))
   ).sort();
@@ -29,7 +29,9 @@ export function GET() {
 
   const body = `# Raznova Exports
 
-> Raznova Exports (a unit of Shrinath Ji Enterprises) is an IEC-registered exporter and wholesale supplier of two-wheeler (motorcycle) spare parts based in Pune, India. It supplies OEM-pattern and aftermarket compatible parts with fitment for Hero, Bajaj, TVS and Honda motorcycles to importers, distributors and dealer networks across Latin America and Africa, shipping from Nhava Sheva (JNPT).
+> ${HERO_ONLY
+    ? "Raznova Exports (a unit of Shrinath Ji Enterprises) is an IEC-registered exporter and wholesale supplier of Hero-fitment two-wheeler (motorcycle) spare parts based in Pune, India. It supplies OEM-pattern and aftermarket compatible parts for Hero motorcycles to importers, distributors and dealer networks across Latin America and Africa, shipping from Nhava Sheva (JNPT)."
+    : "Raznova Exports (a unit of Shrinath Ji Enterprises) is an IEC-registered exporter and wholesale supplier of two-wheeler (motorcycle) spare parts based in Pune, India. It supplies OEM-pattern and aftermarket compatible parts with fitment for Hero, Bajaj, TVS and Honda motorcycles to importers, distributors and dealer networks across Latin America and Africa, shipping from Nhava Sheva (JNPT)."}
 
 Raznova Exports is an independent exporter. It is not affiliated with or authorized by Hero MotoCorp, Bajaj Auto, TVS Motor, or Honda; brand and model names are used only to identify the vehicle a part fits.
 
@@ -49,7 +51,9 @@ Raznova Exports is an independent exporter. It is not affiliated with or authori
 
 ## What Raznova exports
 
-Fitment coverage for Hero, Bajaj, TVS and Honda motorcycle platforms across engine components, electricals and CDI, clutch and transmission, cables and controls, brakes and suspension, filters and service parts, body and visors, and batteries and tyres-tubes. Focus is on fast-moving, high-turnover service parts for commuter and workhorse models (e.g. Bajaj Boxer CT100/BM150, Pulsar, Discover, Platina; TVS Apache RTR, Star HLX; Hero Splendor, HF Deluxe, Hunk).
+${HERO_ONLY
+  ? "Fitment coverage for Hero motorcycle platforms across engine components, electricals and CDI, clutch and transmission, cables and controls, brakes and suspension, filters and service parts, body and visors, and batteries and tyres-tubes. Focus is on fast-moving, high-turnover service parts for commuter and workhorse models (e.g. Hero Splendor, HF Deluxe, Passion, Glamour, Hunk 160R, Xpulse 200, Karizma). 11,251 Hero-fitment part references across 27 models."
+  : "Fitment coverage for Hero, Bajaj, TVS and Honda motorcycle platforms across engine components, electricals and CDI, clutch and transmission, cables and controls, brakes and suspension, filters and service parts, body and visors, and batteries and tyres-tubes. Focus is on fast-moving, high-turnover service parts for commuter and workhorse models (e.g. Bajaj Boxer CT100/BM150, Pulsar, Discover, Platina; TVS Apache RTR, Star HLX; Hero Splendor, HF Deluxe, Hunk)."}
 
 ## Fitment ranges and how to buy
 
@@ -58,7 +62,9 @@ ${link("Motorcycle spare parts exporter in India", "/motorcycle-spare-parts-expo
 ${link("About Raznova Exports (company information)", "/about")}
 ${link("Full parts index (all references)", "/en/parts")}
 ${link("Colombia parts catalogue (part numbers)", "/en/catalogue/colombia")}
-${link("Downloadable export parts catalogue (PDF, Hero/Bajaj/TVS)", "/catalogue/raznova-export-parts-catalogue.pdf")}
+${HERO_ONLY
+  ? link("Downloadable Hero-fitment export catalogue (PDF, 11,251 references)", "/catalogue/raznova-hero-fitment-export-catalogue.pdf")
+  : link("Downloadable export parts catalogue (PDF, Hero/Bajaj/TVS)", "/catalogue/raznova-export-parts-catalogue.pdf")}
 ${link("Request a wholesale quote", "/en/quote")}
 
 ## Hero-fitment export markets

@@ -2,8 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { isLocale } from "@/i18n/locales";
 import { getTranslations } from "@/i18n/translations";
-import catalogs from "@/data/catalogs.json";
-import type { CatalogEntry } from "@/lib/types";
+import { VISIBLE_CATALOGS } from "@/lib/catalogData";
 import CatalogList from "@/components/CatalogList";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { getBrandLogo } from "@/lib/brandLogos";
@@ -30,9 +29,8 @@ export async function generateMetadata({
 }
 
 export function generateStaticParams() {
-  const all = catalogs as CatalogEntry[];
   return Array.from(
-    new Set(all.filter((c) => c.catalog_type === "brand").map((c) => c.brand))
+    new Set(VISIBLE_CATALOGS.filter((c) => c.catalog_type === "brand").map((c) => c.brand))
   ).map((brand) => ({ brand }));
 }
 
@@ -46,7 +44,7 @@ export default async function PartBrandPage({
   const t = getTranslations(locale);
 
   const brandName = decodeURIComponent(brand);
-  const entries = (catalogs as CatalogEntry[]).filter(
+  const entries = VISIBLE_CATALOGS.filter(
     (c) => c.catalog_type === "brand" && c.brand === brandName
   );
 

@@ -1,6 +1,5 @@
 import type { MetadataRoute } from "next";
-import catalogs from "@/data/catalogs.json";
-import type { CatalogEntry } from "@/lib/types";
+import { VISIBLE_CATALOGS } from "@/lib/catalogData";
 import { LOCALES } from "@/i18n/locales";
 import { SITE_URL } from "@/lib/seo";
 import { LANDING_SLUGS } from "@/lib/landings";
@@ -9,7 +8,7 @@ import { LANDING_SLUGS } from "@/lib/landings";
 // date — the site is fully static, so content only changes on deploy.
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
-  const all = catalogs as CatalogEntry[];
+  const all = VISIBLE_CATALOGS;
 
   const vehiclePaths = Array.from(
     new Set(

@@ -1,7 +1,7 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import { whatsappLink } from "@/lib/config";
+import { whatsappLink, HERO_ONLY } from "@/lib/config";
 
 // Always-available WhatsApp entry point, fixed bottom-right on every page, so
 // a visitor is never more than one tap from an enquiry. The message is
@@ -11,10 +11,15 @@ import { whatsappLink } from "@/lib/config";
 // dashboard and on the quote page (which has its own form + CTAs).
 
 const LABEL = { en: "Chat on WhatsApp", es: "WhatsApp" };
-const MESSAGE = {
-  en: "Hi Raznova, I'd like a wholesale quote for two-wheeler spare parts (Hero-fitment, Bajaj, TVS).",
-  es: "Hola Raznova, quiero cotizar repuestos al por mayor para motos (fitment Hero, Bajaj, TVS).",
-};
+const MESSAGE = HERO_ONLY
+  ? {
+      en: "Hi Raznova, I'd like a wholesale quote for Hero-fitment two-wheeler spare parts.",
+      es: "Hola Raznova, quiero cotizar repuestos al por mayor con fitment Hero.",
+    }
+  : {
+      en: "Hi Raznova, I'd like a wholesale quote for two-wheeler spare parts (Hero-fitment, Bajaj, TVS).",
+      es: "Hola Raznova, quiero cotizar repuestos al por mayor para motos (fitment Hero, Bajaj, TVS).",
+    };
 
 export default function FloatingWhatsApp() {
   const pathname = usePathname() || "/";

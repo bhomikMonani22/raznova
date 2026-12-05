@@ -10,6 +10,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import { webPage, breadcrumbs } from "@/lib/schema";
 import FitmentDisclaimer from "@/components/FitmentDisclaimer";
 import ColombiaHeroCTA from "@/components/ColombiaHeroCTA";
+import { HERO_ONLY } from "@/lib/config";
 
 type CatalogueItem = {
   partNo: string;
@@ -212,18 +213,22 @@ export default async function ColombiaCataloguePage({
       <section className="mt-14 card-surface p-6">
         <p className="text-[15px] leading-relaxed text-[var(--muted)]">{t.catalogue.otherBrands}</p>
         <div className="mt-4 flex flex-wrap gap-3">
-          <Link
-            href={`/${locale}/catalog/motorcycle/Bajaj`}
-            className="inline-flex min-h-10 items-center rounded-full border border-[var(--line)] px-4 py-2 text-sm text-[var(--ink)]/85 transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
-          >
-            Bajaj — {t.catalog.title}
-          </Link>
-          <Link
-            href={`/${locale}/catalog/motorcycle/TVS`}
-            className="inline-flex min-h-10 items-center rounded-full border border-[var(--line)] px-4 py-2 text-sm text-[var(--ink)]/85 transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
-          >
-            TVS — {t.catalog.title}
-          </Link>
+          {!HERO_ONLY && (
+            <>
+              <Link
+                href={`/${locale}/catalog/motorcycle/Bajaj`}
+                className="inline-flex min-h-10 items-center rounded-full border border-[var(--line)] px-4 py-2 text-sm text-[var(--ink)]/85 transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
+              >
+                Bajaj — {t.catalog.title}
+              </Link>
+              <Link
+                href={`/${locale}/catalog/motorcycle/TVS`}
+                className="inline-flex min-h-10 items-center rounded-full border border-[var(--line)] px-4 py-2 text-sm text-[var(--ink)]/85 transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
+              >
+                TVS — {t.catalog.title}
+              </Link>
+            </>
+          )}
           <Link
             href={`/${locale}/catalog/motorcycle/Hero`}
             className="inline-flex min-h-10 items-center rounded-full border border-[var(--line)] px-4 py-2 text-sm text-[var(--ink)]/85 transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Locale } from "@/i18n/locales";
 import type { Translations } from "@/i18n/translations";
-import { LANDINGS } from "@/lib/landings";
+import { VISIBLE_LANDINGS as LANDINGS } from "@/lib/landings";
 import SectionHeading from "./SectionHeading";
 
 /** Crawlable prose block: the rest of the homepage is imagery, motion and

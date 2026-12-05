@@ -5,8 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
 import { organizationAndWebsite } from "@/lib/schema";
-import catalogs from "@/data/catalogs.json";
-import type { CatalogEntry } from "@/lib/types";
+import { VISIBLE_CATALOGS } from "@/lib/catalogData";
 
 export function generateStaticParams() {
   return LOCALES.map((locale) => ({ locale }));
@@ -27,7 +26,7 @@ export default async function LocaleLayout({
   return (
     <>
       <JsonLd data={organizationAndWebsite(locale)} />
-      <Header locale={locale} t={t} catalogs={catalogs as CatalogEntry[]} />
+      <Header locale={locale} t={t} catalogs={VISIBLE_CATALOGS} />
       <main className="flex-1">{children}</main>
       <Footer locale={locale} t={t} />
     </>

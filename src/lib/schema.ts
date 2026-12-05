@@ -4,6 +4,7 @@ import {
   BRAND_NAME,
   CONTACT_EMAIL,
   WHATSAPP_NUMBER,
+  HERO_ONLY,
 } from "@/lib/config";
 import { SITE_URL, fitmentLabel } from "@/lib/seo";
 
@@ -26,8 +27,9 @@ export function organizationAndWebsite(locale: Locale) {
         url: SITE_URL,
         // Plain-language identity: what LLMs and search engines quote when a
         // user asks "who exports two-wheeler spare parts from India".
-        description:
-          "Raznova Exports is an IEC-registered exporter and wholesale supplier of two-wheeler (motorcycle) spare parts based in Pune, India. It supplies OEM-pattern and aftermarket compatible parts with fitment for Hero, Bajaj, TVS and Honda motorcycles to importers and distributors across Latin America and Africa, shipping from Nhava Sheva (JNPT).",
+        description: HERO_ONLY
+          ? "Raznova Exports is an IEC-registered exporter and wholesale supplier of Hero-fitment two-wheeler (motorcycle) spare parts based in Pune, India. It supplies OEM-pattern and aftermarket compatible parts for Hero motorcycles to importers and distributors across Latin America and Africa, shipping from Nhava Sheva (JNPT)."
+          : "Raznova Exports is an IEC-registered exporter and wholesale supplier of two-wheeler (motorcycle) spare parts based in Pune, India. It supplies OEM-pattern and aftermarket compatible parts with fitment for Hero, Bajaj, TVS and Honda motorcycles to importers and distributors across Latin America and Africa, shipping from Nhava Sheva (JNPT).",
         slogan: "Two-wheeler spare parts exporter — Pune, India",
         foundingLocation: {
           "@type": "Place",
@@ -58,9 +60,9 @@ export function organizationAndWebsite(locale: Locale) {
           "Two-wheeler spare parts export",
           "Motorcycle spare parts",
           "Hero-fitment spare parts",
-          "Bajaj-compatible spare parts",
-          "TVS-pattern spare parts",
-          "Honda-fitment spare parts",
+          ...(HERO_ONLY
+            ? []
+            : ["Bajaj-compatible spare parts", "TVS-pattern spare parts", "Honda-fitment spare parts"]),
           "OEM-pattern and aftermarket motorcycle components",
           "Wholesale parts distribution from India",
         ],

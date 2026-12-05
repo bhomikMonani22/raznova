@@ -201,19 +201,19 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
     hero: {
       title: "Genuine & OEM-Grade Two-Wheeler Spare Parts, Exported Worldwide",
       subtitle:
-        "Raznova supplies own-brand and trusted carried-brand spare parts for Hero, Bajaj, TVS and more — built for export partners across Latin America and Africa.",
+        "Raznova supplies OEM-pattern and aftermarket Hero-fitment spare parts — built for export partners across Latin America and Africa.",
       cta: "Request a Quote",
       ctaBrowse: "Browse Catalogs",
       ctaQuote: "Request a Quote",
       ctaWhatsapp: "Get a Quote on WhatsApp",
       ctaEmail: "Email us",
-      statFitment: "Hero · Bajaj · TVS fitment",
+      statFitment: "Hero-fitment · OEM-pattern",
       statShipping: "Shipping to LatAm & Africa",
       statExport: "Export-ready: IEC & GST registered",
     },
     trust: {
       brandsLabel: "brand patterns",
-      brandsSub: "Hero · Bajaj · TVS · Honda fitment",
+      brandsSub: "Hero-fitment · OEM-pattern",
       iecLabel: "IEC",
       gstinLabel: "GSTIN",
       portLabel: "Ships from",
@@ -273,7 +273,7 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
       eyebrow: "About Raznova Exports",
       title: "Two-wheeler spare parts exporter, Pune, India",
       paragraphs: [
-        "Raznova Exports is a Pune, India-based exporter of two-wheeler spare parts for Bajaj, TVS, Hero and Honda motorcycles, serving importers, distributors and wholesalers internationally. IEC HFRPM4730J, GSTIN 27HFRPM4730J1ZT.",
+        "Raznova Exports is a Pune, India-based exporter of Hero-fitment two-wheeler spare parts, serving importers, distributors and wholesalers internationally. IEC HFRPM4730J, GSTIN 27HFRPM4730J1ZT.",
         "Our range covers engine components, electricals and CDI, clutch and transmission, cables and controls, brakes and suspension, filters and service parts, body and visors, and batteries and tyres-tubes. We stock the fast-moving references that turn over in real markets rather than slow long-tail parts, and we consolidate mixed-model, mixed-category container loads so a distributor can cover a whole market from one shipment.",
         "Every consignment is QC-checked, sea-worthy export-packed and photographed before sealing, then dispatched from Nhava Sheva (JNPT) with a complete document set — bill of lading, commercial invoice and packing list. We ship to Latin America and to East and Southern Africa on TT or LC terms, with ECGC-insured export shipments and quotations returned within one working day.",
       ],
@@ -300,7 +300,7 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
       download: "Download as CSV",
       downloadPdf: "Download full catalogue (PDF)",
       partsCount: "part references",
-      otherBrands: "The downloadable PDF catalogue above covers Bajaj-compatible and TVS-pattern ranges as well — Boxer, Discover, Platina and Pulsar fitment, plus the Apache RTR line — with part numbers for every model. Send us the models you stock for a matching quotation.",
+      otherBrands: "The downloadable catalogue above covers our full Hero-fitment range — Splendor, HF Deluxe, Passion, Glamour, Hunk, Xpulse and more — with part numbers for every model. Send us the models you stock for a matching quotation.",
       linkLabel: "Colombia parts catalogue",
     },
     globalReach: {
@@ -415,19 +415,19 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
     hero: {
       title: "Repuestos para Motos de Calidad OEM, Exportados a Todo el Mundo",
       subtitle:
-        "Raznova suministra repuestos de marca propia y de marcas reconocidas para Hero, Bajaj, TVS y más — pensado para socios exportadores en América Latina y África.",
+        "Raznova suministra repuestos con fitment Hero (patrón OEM y aftermarket) — pensado para socios exportadores en América Latina y África.",
       cta: "Solicitar Cotización",
       ctaBrowse: "Ver Catálogos", // TODO: confirm Spanish copy
       ctaQuote: "Solicitar Cotización",
       ctaWhatsapp: "Cotice por WhatsApp",
       ctaEmail: "Escríbanos",
-      statFitment: "Compatibilidad Hero · Bajaj · TVS", // TODO: confirm Spanish copy
+      statFitment: "Fitment Hero · patrón OEM",
       statShipping: "Envíos a LatAm y África", // TODO: confirm Spanish copy
       statExport: "Listo para exportar: IEC y GST registrados", // TODO: confirm Spanish copy
     },
     trust: {
       brandsLabel: "patrones de marca",
-      brandsSub: "Compatibilidad Hero · Bajaj · TVS · Honda",
+      brandsSub: "Fitment Hero · patrón OEM",
       iecLabel: "IEC",
       gstinLabel: "GSTIN",
       portLabel: "Embarques desde",
@@ -487,7 +487,7 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
       eyebrow: "Sobre Raznova Exports",
       title: "Exportador de repuestos para motos, Pune, India",
       paragraphs: [
-        "Raznova Exports es un exportador de repuestos para motos con sede en Pune, India, para motocicletas Bajaj, TVS, Hero y Honda, atendiendo a importadores, distribuidores y mayoristas a nivel internacional. IEC HFRPM4730J, GSTIN 27HFRPM4730J1ZT.",
+        "Raznova Exports es un exportador de repuestos con fitment Hero con sede en Pune, India, atendiendo a importadores, distribuidores y mayoristas a nivel internacional. IEC HFRPM4730J, GSTIN 27HFRPM4730J1ZT.",
         "Nuestra gama cubre componentes de motor, eléctricos y CDI, embrague y transmisión, cables y controles, frenos y suspensión, filtros y piezas de mantenimiento, carrocería y visores, además de baterías y llantas-neumáticos. Mantenemos en stock las referencias de alta rotación que realmente se mueven en el mercado, y consolidamos contenedores con modelos y categorías mixtas para que un distribuidor cubra todo su mercado en un solo embarque.",
         "Cada consignación se verifica, se empaca para transporte marítimo y se fotografía antes de sellar, y luego se despacha desde Nhava Sheva (JNPT) con la documentación completa: conocimiento de embarque, factura comercial y lista de empaque. Enviamos a América Latina y a África Oriental y Meridional con términos TT o LC, con embarques asegurados por ECGC y cotizaciones en un día hábil.",
       ],
@@ -514,7 +514,7 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
       download: "Descargar en CSV",
       downloadPdf: "Descargar catálogo completo (PDF)",
       partsCount: "referencias",
-      otherBrands: "El catálogo en PDF descargable arriba también incluye las gamas compatibles con Bajaj y de patrón TVS — Boxer, Discover, Platina y Pulsar, además de la línea Apache RTR — con números de parte para cada modelo. Indíquenos los modelos que maneja para una cotización.",
+      otherBrands: "El catálogo descargable arriba cubre toda nuestra gama con fitment Hero — Splendor, HF Deluxe, Passion, Glamour, Hunk, Xpulse y más — con números de parte para cada modelo. Indíquenos los modelos que maneja para una cotización.",
       linkLabel: "Catálogo de repuestos Colombia",
     },
     globalReach: {
@@ -629,19 +629,19 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
     hero: {
       title: "Genuine & OEM-Grade Two-Wheeler Spare Parts, Exported to Africa",
       subtitle:
-        "Raznova supplies own-brand and trusted carried-brand spare parts for Hero, Bajaj, TVS and more — built for distribution partners across Southern and East Africa.",
+        "Raznova supplies OEM-pattern and aftermarket Hero-fitment spare parts — built for distribution partners across Southern and East Africa.",
       cta: "Request a Quote",
       ctaBrowse: "Browse Catalogs", // inherited from en
       ctaQuote: "Request a Quote",
       ctaWhatsapp: "Get a Quote on WhatsApp",
       ctaEmail: "Email us",
-      statFitment: "Hero · Bajaj · TVS fitment", // inherited from en
+      statFitment: "Hero-fitment · OEM-pattern", // inherited from en
       statShipping: "Shipping to Southern & East Africa",
       statExport: "Export-ready: IEC & GST registered", // inherited from en
     },
     trust: {
       brandsLabel: "brand patterns",
-      brandsSub: "Hero · Bajaj · TVS · Honda fitment",
+      brandsSub: "Hero-fitment · OEM-pattern",
       iecLabel: "IEC",
       gstinLabel: "GSTIN",
       portLabel: "Ships from",
@@ -701,7 +701,7 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
       eyebrow: "About Raznova Exports",
       title: "Two-wheeler spare parts exporter to Africa",
       paragraphs: [
-        "Raznova Exports is a Pune, India-based exporter of two-wheeler spare parts for Bajaj, TVS, Hero and Honda motorcycles, serving importers, distributors and wholesalers internationally. IEC HFRPM4730J, GSTIN 27HFRPM4730J1ZT.",
+        "Raznova Exports is a Pune, India-based exporter of Hero-fitment two-wheeler spare parts, serving importers, distributors and wholesalers internationally. IEC HFRPM4730J, GSTIN 27HFRPM4730J1ZT.",
         "Our range covers engine components, electricals and CDI, clutch and transmission, cables and controls, brakes and suspension, filters and service parts, body and visors, and batteries and tyres-tubes. We stock the fast-moving references that turn over in African markets — including the Boxer, HLX and commuter workhorse platforms — and consolidate mixed-model container loads so a distributor can cover a whole market from one shipment.",
         "Every consignment is QC-checked, sea-worthy export-packed and photographed before sealing, then dispatched from Nhava Sheva (JNPT) to Durban, Mombasa and Dar es Salaam with a complete document set — bill of lading, commercial invoice and packing list. We work on TT or LC terms, with ECGC-insured export shipments and quotations returned within one working day.",
       ],
@@ -728,7 +728,7 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
       download: "Download as CSV",
       downloadPdf: "Download full catalogue (PDF)",
       partsCount: "part references",
-      otherBrands: "The downloadable PDF catalogue above covers Bajaj-compatible and TVS-pattern ranges as well — Boxer, Discover, Platina and Pulsar fitment, plus the Apache RTR line — with part numbers for every model. Send us the models you stock for a matching quotation.",
+      otherBrands: "The downloadable catalogue above covers our full Hero-fitment range — Splendor, HF Deluxe, Passion, Glamour, Hunk, Xpulse and more — with part numbers for every model. Send us the models you stock for a matching quotation.",
       linkLabel: "Colombia parts catalogue",
     },
     globalReach: {
