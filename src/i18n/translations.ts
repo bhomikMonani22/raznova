@@ -45,6 +45,33 @@ export type Translations = {
     subtitle: string;
     items: { title: string; body: string }[];
   };
+  heroRange: {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    searchPlaceholder: string;
+    familyAll: string;
+    families: { code: string; label: string }[];
+    moqLabel: string;
+    qtyLabel: string;
+    addLabel: string;
+    addedLabel: string;
+    noResults: string;
+    loading: string;
+    typeToSearch: string;
+    orderTitle: string;
+    orderEmpty: string;
+    linesLabel: string;
+    unitsLabel: string;
+    whatsappLabel: string;
+    emailLabel: string;
+    clearLabel: string;
+    removeLabel: string;
+    orderHeading: string;
+    orderFooter: string;
+    emailSubject: string;
+    disclaimer: string;
+  };
   howWeWork: {
     eyebrow: string;
     title: string;
@@ -244,6 +271,42 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
         { title: "Body & Visors", body: "Mirrors, visors, indicators and body fitment parts." },
         { title: "Batteries & Tyres-Tubes", body: "Batteries plus JK Tyre tyres and tubes, export-packed." },
       ],
+    },
+    heroRange: {
+      eyebrow: "Hero Parts · Build your order",
+      title: "Find your part. Build your order. Send it in one tap.",
+      subtitle:
+        "Search 18,000+ Hero-fitment part numbers, add your quantities and send the order straight to us on WhatsApp or email. Export MOQ is 100 pieces per part.",
+      searchPlaceholder: "Search part number or name — e.g. 29K210S, silencer, clutch, Splendor",
+      familyAll: "All ranges",
+      families: [
+        { code: "ENTRY 100", label: "Entry 100cc" },
+        { code: "COMMUTER 125", label: "Commuter 125cc" },
+        { code: "PREMIUM", label: "Premium" },
+        { code: "SCOOTER", label: "Scooters" },
+        { code: "EV", label: "Electric" },
+        { code: "OTHER", label: "Other" },
+      ],
+      moqLabel: "MOQ",
+      qtyLabel: "Qty",
+      addLabel: "Add",
+      addedLabel: "Added",
+      noResults: "No parts match. Try the exact part number.",
+      loading: "Loading the Hero parts list…",
+      typeToSearch: "Type a part number or name, or pick a range to start.",
+      orderTitle: "Your order",
+      orderEmpty: "No parts yet — search above or pick a range, set a quantity and Add.",
+      linesLabel: "lines",
+      unitsLabel: "pcs",
+      whatsappLabel: "Send order on WhatsApp",
+      emailLabel: "Send by email",
+      clearLabel: "Clear",
+      removeLabel: "Remove",
+      orderHeading: "RAZNOVA EXPORTS — Hero parts enquiry (Hero-fitment · OEM-pattern / aftermarket)",
+      orderFooter: "Please quote FOB Nhava Sheva (JNPT). Sent via raznova.in",
+      emailSubject: "Hero parts enquiry — Raznova Exports",
+      disclaimer:
+        "Part numbers and model names are Hero MotoCorp Ltd. references, shown for fitment identification only. Raznova supplies OEM-pattern and aftermarket parts and is an independent exporter — not affiliated with, authorised by, or an official channel of Hero MotoCorp. No prices are shown; quantities are indicative and confirmed on quotation.",
     },
     howWeWork: {
       eyebrow: "Export operations",
@@ -459,6 +522,42 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
         { title: "Baterías y llantas-neumáticos", body: "Baterías, más llantas y neumáticos JK Tyre, empacados para exportación." },
       ],
     },
+    heroRange: {
+      eyebrow: "Repuestos Hero · Arma tu pedido",
+      title: "Encuentra tu pieza. Arma tu pedido. Envíalo en un toque.",
+      subtitle:
+        "Busca entre más de 18,000 números de parte con fitment Hero, agrega tus cantidades y envía el pedido directo por WhatsApp o correo. El MOQ de exportación es 100 piezas por parte.",
+      searchPlaceholder: "Busca número de parte o nombre — p. ej. 29K210S, silenciador, clutch, Splendor",
+      familyAll: "Todas las gamas",
+      families: [
+        { code: "ENTRY 100", label: "Entrada 100cc" },
+        { code: "COMMUTER 125", label: "Commuter 125cc" },
+        { code: "PREMIUM", label: "Premium" },
+        { code: "SCOOTER", label: "Scooters" },
+        { code: "EV", label: "Eléctricos" },
+        { code: "OTHER", label: "Otros" },
+      ],
+      moqLabel: "MOQ",
+      qtyLabel: "Cant.",
+      addLabel: "Agregar",
+      addedLabel: "Agregado",
+      noResults: "Ninguna pieza coincide. Prueba con el número de parte exacto.",
+      loading: "Cargando la lista de repuestos Hero…",
+      typeToSearch: "Escribe un número de parte o nombre, o elige una gama para empezar.",
+      orderTitle: "Tu pedido",
+      orderEmpty: "Aún no hay piezas — busca arriba o elige una gama, pon una cantidad y Agrega.",
+      linesLabel: "líneas",
+      unitsLabel: "pzs",
+      whatsappLabel: "Enviar pedido por WhatsApp",
+      emailLabel: "Enviar por correo",
+      clearLabel: "Vaciar",
+      removeLabel: "Quitar",
+      orderHeading: "RAZNOVA EXPORTS — Consulta de repuestos Hero (fitment Hero · patrón OEM / aftermarket)",
+      orderFooter: "Por favor cotizar FOB Nhava Sheva (JNPT). Enviado vía raznova.in",
+      emailSubject: "Consulta de repuestos Hero — Raznova Exports",
+      disclaimer:
+        "Los números de parte y nombres de modelos son referencias de Hero MotoCorp Ltd., mostrados solo para identificación de compatibilidad. Raznova suministra piezas con patrón OEM y aftermarket y es un exportador independiente, no afiliado ni autorizado por Hero MotoCorp. No se muestran precios; las cantidades son indicativas y se confirman en la cotización.",
+    },
     howWeWork: {
       eyebrow: "Operaciones de exportación",
       title: "Cómo trabajamos",
@@ -672,6 +771,42 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
         { title: "Body & Visors", body: "Mirrors, visors, indicators and body fitment parts." },
         { title: "Batteries & Tyres-Tubes", body: "Batteries plus JK Tyre tyres and tubes, export-packed." },
       ],
+    },
+    heroRange: {
+      eyebrow: "Hero Parts · Build your order",
+      title: "Find your part. Build your order. Send it in one tap.",
+      subtitle:
+        "Search 18,000+ Hero-fitment part numbers, add your quantities and send the order straight to us on WhatsApp or email. Export MOQ is 100 pieces per part.",
+      searchPlaceholder: "Search part number or name — e.g. 29K210S, silencer, clutch, Splendor",
+      familyAll: "All ranges",
+      families: [
+        { code: "ENTRY 100", label: "Entry 100cc" },
+        { code: "COMMUTER 125", label: "Commuter 125cc" },
+        { code: "PREMIUM", label: "Premium" },
+        { code: "SCOOTER", label: "Scooters" },
+        { code: "EV", label: "Electric" },
+        { code: "OTHER", label: "Other" },
+      ],
+      moqLabel: "MOQ",
+      qtyLabel: "Qty",
+      addLabel: "Add",
+      addedLabel: "Added",
+      noResults: "No parts match. Try the exact part number.",
+      loading: "Loading the Hero parts list…",
+      typeToSearch: "Type a part number or name, or pick a range to start.",
+      orderTitle: "Your order",
+      orderEmpty: "No parts yet — search above or pick a range, set a quantity and Add.",
+      linesLabel: "lines",
+      unitsLabel: "pcs",
+      whatsappLabel: "Send order on WhatsApp",
+      emailLabel: "Send by email",
+      clearLabel: "Clear",
+      removeLabel: "Remove",
+      orderHeading: "RAZNOVA EXPORTS — Hero parts enquiry (Hero-fitment · OEM-pattern / aftermarket)",
+      orderFooter: "Please quote FOB Nhava Sheva (JNPT). Sent via raznova.in",
+      emailSubject: "Hero parts enquiry — Raznova Exports",
+      disclaimer:
+        "Part numbers and model names are Hero MotoCorp Ltd. references, shown for fitment identification only. Raznova supplies OEM-pattern and aftermarket parts and is an independent exporter — not affiliated with, authorised by, or an official channel of Hero MotoCorp. No prices are shown; quantities are indicative and confirmed on quotation.",
     },
     howWeWork: {
       eyebrow: "Export operations",

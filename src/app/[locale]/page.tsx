@@ -81,6 +81,7 @@ const TrustStrip = dynamic(() => import("@/components/TrustStrip"));
 const HeroSpotlight = dynamic(() => import("@/components/HeroSpotlight"));
 const InventoryGrid = dynamic(() => import("@/components/InventoryGrid"));
 const ProductCategories = dynamic(() => import("@/components/ProductCategories"));
+const HeroPartsOrder = dynamic(() => import("@/components/HeroPartsOrder"));
 const Showcase = dynamic(() => import("@/components/Showcase"));
 const BrandsMarquee = dynamic(() => import("@/components/BrandsMarquee"));
 const HowWeWork = dynamic(() => import("@/components/HowWeWork"));
@@ -110,6 +111,7 @@ export default async function HomePage({
       <HeroSpotlight locale={locale} />
       <InventoryGrid t={t} />
       <ProductCategories t={t} />
+      <HeroPartsOrder locale={locale} t={t} />
       <Showcase
         locale={locale}
         t={t}
