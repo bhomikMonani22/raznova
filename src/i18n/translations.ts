@@ -199,7 +199,7 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
       language: "Language",
     },
     hero: {
-      title: "Genuine & OEM-Grade Two-Wheeler Spare Parts, Exported Worldwide",
+      title: "Hero-Fitment Spare Parts, Exported Worldwide",
       subtitle:
         "Raznova supplies OEM-pattern and aftermarket Hero-fitment spare parts — built for export partners across Latin America and Africa.",
       cta: "Request a Quote",
@@ -318,7 +318,7 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
       ],
     },
     positioning: {
-      line: "Genuine-grade aftermarket parts · OEM fitment referenced · Export-ready",
+      line: "Hero spare parts · OEM-pattern & aftermarket · Export-ready",
     },
     brandsMarquee: {
       title: "Brands we carry",
@@ -413,7 +413,7 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
       language: "Idioma",
     },
     hero: {
-      title: "Repuestos para Motos de Calidad OEM, Exportados a Todo el Mundo",
+      title: "Repuestos con Fitment Hero, Exportados a Todo el Mundo",
       subtitle:
         "Raznova suministra repuestos con fitment Hero (patrón OEM y aftermarket) — pensado para socios exportadores en América Latina y África.",
       cta: "Solicitar Cotización",
@@ -532,7 +532,7 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
       ],
     },
     positioning: {
-      line: "Repuestos de calidad aftermarket · Compatibilidad OEM referenciada · Listo para exportar", // TODO: confirm Spanish copy
+      line: "Repuestos Hero · patrón OEM y aftermarket · Listo para exportar", // TODO: confirm Spanish copy
     },
     brandsMarquee: {
       title: "Marcas que distribuimos", // TODO: confirm Spanish copy
@@ -627,7 +627,7 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
       language: "Language",
     },
     hero: {
-      title: "Genuine & OEM-Grade Two-Wheeler Spare Parts, Exported to Africa",
+      title: "Hero-Fitment Spare Parts, Exported to Africa",
       subtitle:
         "Raznova supplies OEM-pattern and aftermarket Hero-fitment spare parts — built for distribution partners across Southern and East Africa.",
       cta: "Request a Quote",
@@ -746,7 +746,7 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
       ],
     },
     positioning: {
-      line: "Genuine-grade aftermarket parts · OEM fitment referenced · Export-ready", // inherited from en
+      line: "Hero spare parts · OEM-pattern & aftermarket · Export-ready", // inherited from en
     },
     brandsMarquee: {
       title: "Brands we carry", // inherited from en
